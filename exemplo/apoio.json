@@ -1,0 +1,84 @@
+{
+  "tasks": [
+    {
+      "title": "School pickup",
+      "category": "transport",
+      "owner": "Ana",
+      "due_in_days": -2,
+      "effort_h": 1.5,
+      "done": true
+    },
+    {
+      "title": "Library books return",
+      "category": "other",
+      "owner": "Ana",
+      "due_in_days": -3,
+      "effort_h": 0.5,
+      "done": false
+    },
+    {
+      "title": "Dentist appointment",
+      "category": "health_admin",
+      "owner": "Bruno",
+      "due_in_days": -1,
+      "effort_h": 2.0,
+      "done": false
+    },
+    {
+      "title": "Reading homework",
+      "category": "homework",
+      "owner": "Carla",
+      "due_in_days": 0,
+      "effort_h": 1.0,
+      "done": false
+    },
+    {
+      "title": "Bath and bedtime routine",
+      "category": "rest",
+      "owner": "Bruno",
+      "due_in_days": 0,
+      "effort_h": 1.0,
+      "done": true
+    },
+    {
+      "title": "Weekly groceries",
+      "category": "food",
+      "owner": "Diego",
+      "due_in_days": 1,
+      "effort_h": 2.5,
+      "done": true
+    },
+    {
+      "title": "Afternoon rest routine",
+      "category": "rest",
+      "owner": "Diego",
+      "due_in_days": 1,
+      "effort_h": 1.0,
+      "done": false
+    },
+    {
+      "title": "Football practice ride",
+      "category": "transport",
+      "owner": "Bruno",
+      "due_in_days": 2,
+      "effort_h": 2.0,
+      "done": false
+    },
+    {
+      "title": "Meal prep for the week",
+      "category": "food",
+      "owner": "Ana",
+      "due_in_days": 3,
+      "effort_h": 3.0,
+      "done": false
+    },
+    {
+      "title": "Vaccination card update",
+      "category": "health_admin",
+      "owner": "Carla",
+      "due_in_days": 5,
+      "effort_h": 0.5,
+      "done": true
+    }
+  ]
+}
