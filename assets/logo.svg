@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1158 logo">
+  <rect width="240" height="240" rx="52" fill="#03120c"/>
+  <line x1="34" y1="82" x2="206" y2="82" stroke="#065f46" stroke-width="10" stroke-linecap="round"/>
+  <line x1="34" y1="132" x2="206" y2="132" stroke="#065f46" stroke-width="10" stroke-linecap="round"/>
+  <line x1="34" y1="182" x2="206" y2="182" stroke="#065f46" stroke-width="10" stroke-linecap="round"/>
+  <line x1="120" y1="46" x2="120" y2="206" stroke="#a7f3d0" stroke-width="4" stroke-dasharray="8 7"/>
+  <circle cx="66" cy="82" r="17" fill="#fbbf24" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="168" cy="82" r="17" fill="#6ee7b7" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="120" cy="132" r="19" fill="#34d399" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="86" cy="182" r="17" fill="#6ee7b7" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="190" cy="182" r="17" fill="#34d399" stroke="#ffffff" stroke-width="4"/>
+  <text x="120" y="36" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#ecfdf5">1158</text>
+</svg>
